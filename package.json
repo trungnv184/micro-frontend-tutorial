@@ -1,0 +1,11 @@
+{
+  "name": "microfrontend-admin",
+  "private": true,
+  "scripts": {
+    "start": "concurrently \"npm start --prefix shell\" \"npm start --prefix analytics\" \"npm start --prefix users\" \"npm start --prefix settings\" \"npm start --prefix todos\"",
+    "install:all": "npm install --prefix shell && npm install --prefix analytics && npm install --prefix users && npm install --prefix settings && npm install --prefix todos"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
